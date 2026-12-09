@@ -56,6 +56,13 @@
   .note{font-size:13px;color:var(--sub);text-align:center;margin:18px 4px 0;line-height:1.6}
   footer{text-align:center;margin-top:22px;font-size:14px;color:var(--sub)}
   footer b{color:var(--ink)}
+.promo{background:linear-gradient(135deg,#1a1203,#3b2a06);border-radius:20px;padding:22px 20px 16px;margin-bottom:18px;color:#fff;box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.promo .tag{color:#ffd76a;font-weight:800;font-size:13px;letter-spacing:2px}
+.promo h2{font-size:21px;margin:6px 0 14px;font-weight:800}
+.rates{display:flex;align-items:flex-end;gap:18px}.rate .p{font-size:14px;color:#e9d9a8}
+.rate .v{font-size:52px;font-weight:900;color:#ffd76a;letter-spacing:-2px;line-height:1}.rate .v small{font-size:22px}
+.rate.r2 .v{font-size:34px;color:#fff}.fine{font-size:11px;color:#bfb291;margin-top:14px;line-height:1.5}
+footer .tel{display:inline-block;margin-top:10px;padding:12px 22px;border-radius:999px;background:#fff;border:1.5px solid var(--blue);color:var(--blue);font-weight:800;font-size:17px;text-decoration:none}
 </style>
 </head>
 <body>
@@ -65,6 +72,8 @@
     <h1>연금 가이드 모음</h1>
     <p>아래 버튼을 눌러 필요한 안내를 확인하세요.</p>
   </header>
+<div class="promo"><div class="tag">SPECIAL RATE · 특판</div><h2>삼성동PB센터 고객 한정 특별금리</h2>
+<div class="rates"><div class="rate"><div class="p">1년 만기</div><div class="v">5.1<small>%</small></div></div><div class="rate r2"><div class="p">6개월 만기</div><div class="v">4.8<small>%</small></div></div></div><p class="fine">[상품명] · 세전 연 금리 · 기준일 2026.12.○○ · 한도 소진 시 조기 마감될 수 있음<br>[예금자보호 여부 문구] · [준법감시인 심사필 제0000-00000호]</p></div>
 
   <a class="card" href="https://kbox.kis-static.finance/pages/mts-online-pages/pages/app-guide/index.html" target="_blank" rel="noopener">
     <div class="num">1</div>
@@ -89,7 +98,7 @@
 
   <p class="note">PDF는 처음 열 때 몇 초 정도 걸릴 수 있습니다.</p>
 
-  <footer>문의: <b>한국투자증권 삼성동PB센터</b></footer>
+  <footer>한국투자증권 삼성동PB센터<br><a class="tel" href="tel:02-2006-6309">📞 문의 : 02-2006-6309</a></footer>
 </div>
 <script>
   document.querySelectorAll(".month").forEach(function(el){ el.textContent = MONTH; });
